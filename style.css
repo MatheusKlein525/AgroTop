@@ -1,0 +1,102 @@
+body{
+    background:#d8e6d1;
+    font-family:Arial, Helvetica, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.painel{
+    text-align:center;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    width:400px;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+h1{
+    color:#2c6e49;
+}
+
+#display{
+    background:black;
+    color:#00ff00;
+    font-size:40px;
+    font-family:'Courier New', monospace;
+    padding:15px;
+    margin:20px 0;
+    border-radius:5px;
+}
+
+.silo{
+    width:120px;
+    height:250px;
+    border:4px solid #555;
+    margin:20px auto;
+    position:relative;
+    overflow:hidden;
+    background:#eee;
+    border-radius:0 0 15px 15px;
+}
+
+#nivel{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    height:0%;
+    background:#d4a017;
+    transition:height 0.5s ease;
+}
+
+button{
+    padding:12px;
+    margin:8px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+#carregar{
+    background:#2c6e49;
+    color:white;
+}
+
+#reset{
+    background:#d62828;
+    color:white;
+}
+
+button:disabled{
+    background:gray;
+    cursor:not-allowed;
+}
+
+#mensagem{
+    margin-top:15px;
+    font-weight:bold;
+}
+
+/* Painel LED piscando */
+
+.led-alerta{
+    color:white !important;
+    background:red !important;
+    animation:piscando 0.7s infinite;
+}
+
+@keyframes piscando{
+    0%{
+        opacity:1;
+    }
+
+    50%{
+        opacity:0.3;
+    }
+
+    100%{
+        opacity:1;
+    }
+}
